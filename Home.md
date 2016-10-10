@@ -2,7 +2,11 @@
 
 _process images for internet publication_
 
-This repository is a collection of small scripts for applying ImageMagick tools to my images prior to publication in the wild.
+This repository is a collection of small scripts for applying ImageMagick tools to my images prior to publication in the wild:
+
+* [resize](https://github.com/coolparadox/watermark/wiki/resize-help) - Resizes an image to medium quality for web publication
+* [watermark](https://github.com/coolparadox/watermark/wiki/watermark-help) - Watermarks an image with a textual label
+* [label](https://github.com/coolparadox/watermark/wiki/label-help) - Labels an image at the bottom with a textual line.
 
 A common workflow is to pipe them:
 
