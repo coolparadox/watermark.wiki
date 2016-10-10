@@ -1,6 +1,8 @@
-**PROCESS IMAGES FOR INTERNET PUBLICATION**
+**Watermark**
 
-The _watermark_ repository is a collection of small scripts for applying ImageMagick tools to my images prior to publication in the wild.
+_process images for internet publication_
+
+This repository is a collection of small scripts for applying ImageMagick tools to my images prior to publication in the wild.
 
 A common workflow is to pipe them:
 
